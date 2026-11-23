@@ -48,7 +48,6 @@ In your flake.nix merge values with:
 ```
 
 Note: importing the flake automatically enables the service, you need only specify options. Make sure you add your user to nordvpn group with `services.nordvpn.users = ["<youruser>" ];`
-
 If (for some obscure reason) you want to import without enabling, explicitly declare `services.nordvpn.enable = false`
 
 
@@ -105,6 +104,18 @@ cliHash = dummyHash
 guiHash = dummyHash
 ```
 And the modify back as needed
+
+## Options
+
+- `services.nordvpn.enable = <bool>`: enalbe/disable service
+- `services.nordvpn.users = [ "<user>" ]`: adds `user` to the `nordvpn` group
+- `services.nordvpn.enableGui = <bool>`:also install the GUI app. Default to false.
+- `services.nordvpn.autoStart = <bool>`: makes NordVPN service auto-start. Default to false.
+- `enableResolved = <bool>`: enables `systemd-resolved`. Default to true; as you really need this for the vpn to work. But you have the option. If you have
+- `services.nordvpn.setReversePath = <"loose">; or <"strict">`: Sets `networking.firewall.checkReversePath`. Defefault to "loose", because again it's needed for proper functioning.
+
+- `services.nordvpn.openFirewall = <bool>`: Wether to open firewall for Nordvpn. Default to false
+- `services.nordvpn.mtu = <int>; or null`: Sets the maximum network package size. Leave empty for NordVPN's default; which seems to work fine.
 
 ## Usage
 
