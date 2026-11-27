@@ -7,15 +7,15 @@
 
 let
   # MARK: Modify Values Here
-  version = "6.1.0";
+  version = "6.1.1";
 
   dummyHash = "sha256-0000000000000000000000000000000000000000000=";
 
   cliUrl = "https://repo.nordvpn.com/deb/nordvpn/debian/pool/main/n/nordvpn/nordvpn_${version}_amd64.deb";
-  cliHash = "sha256-+LVIm6uytn+0ncjtiRueQjB4gx27OtJ2+uHlxiVHMfs=";
+  cliHash = "sha256-ZzV4L4Tts3b97gFFCmQW3Zo81WRcQyB9QkQu/EpcBN4=";
 
   guiUrl = "https://repo.nordvpn.com/deb/nordvpn/debian/pool/main/n/nordvpn-gui/nordvpn-gui_${version}_amd64.deb";
-  guiHash = "sha256-ApdJbnwcDuA4eW/LYC/BXFDmum0K6gQVJz73qjgpmGg=";
+  guiHash = "sha256-9k/+N85IPA9xe4tWWCXM4tfjUIhcW4RwoGQa6T0lzQE=";
 
   cfg = config.services.nordvpn;
 
