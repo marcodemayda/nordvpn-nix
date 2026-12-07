@@ -1,3 +1,7 @@
+# Note
+
+Since 26.11 NordVPN is officially in nixpkgs; while not having as many option, it's plenty enough to be trustworthy imo. No longer actively updating.
+
 # nix-nordvpn
 
 Derivation for NordVPN on Nix.
